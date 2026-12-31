@@ -53,7 +53,7 @@ reg add "%KEY%" /v Person /t REG_EXPAND_SZ /d "%P%\Person.ani" /f >nul
 reg add "%KEY%" /ve /t REG_SZ /d "%PACK%" /f >nul
 reg add "%KEY%" /v "Scheme Source" /t REG_DWORD /d 1 /f >nul
 reg add "%KEY%\Schemes" /v "%PACK%" /t REG_EXPAND_SZ /d "%P%\Arrow.ani,%P%\Help.ani,%P%\AppStarting.ani,%P%\Wait.ani,%P%\Crosshair.ani,%P%\IBeam.ani,%P%\NWPen.ani,%P%\No.ani,%P%\SizeNS.ani,%P%\SizeWE.ani,%P%\SizeNWSE.ani,%P%\SizeNESW.ani,%P%\SizeAll.ani,%P%\UpArrow.ani,%P%\Hand.ani,%P%\Pin.ani,%P%\Person.ani" /f >nul
-set "TAM=48"
+set "TAM=64"
 if exist "%DEST%\tamano.txt" set /p TAM=<"%DEST%\tamano.txt"
 reg add "%KEY%" /v CursorBaseSize /t REG_DWORD /d %TAM% /f >nul
 call :aplicar
@@ -74,7 +74,7 @@ goto menu
 :tamano
 if not exist "%DEST%\respaldo.reg" echo Primero instala un pack.& pause & goto menu
 echo.
-echo  1. Normal    2. Un poco mas grande    3. Grande
+echo  1. Normal    2. Mediano    3. Grande
 choice /c 123 /n /m "Elige el tamano: "
 set "TAM=32"
 if errorlevel 2 set "TAM=48"

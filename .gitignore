@@ -1,3 +1,6 @@
 # Primera version, sin animar
 *.cur
 vista-previa.png
+
+# Solo para uso del autor
+SUBIR-A-GITHUB.bat
