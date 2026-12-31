@@ -14,6 +14,7 @@ git config user.name >nul
 if errorlevel 1 git config user.name "THEAce-17"
 git config user.email >nul
 if errorlevel 1 git config user.email "THEAce-17@users.noreply.github.com"
+git rm --cached -q --ignore-unmatch SUBIR-A-GITHUB.bat
 git add -A
 if errorlevel 1 goto error
 git diff --cached --quiet
